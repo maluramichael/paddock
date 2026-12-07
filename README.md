@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=paddock)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=paddock)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=paddock)
 <!-- links:end -->
 
 **Translucent, collapsible areas for your Windows desktop: tidy without getting in your way.**
@@ -50,6 +51,8 @@ There is also a **portable ZIP**, which only notifies you about new versions. Un
 Requirements: Windows 10 1903 or newer, or Windows 11 (x64). Rounded corners need Windows 11.
 
 > The user interface is currently German.
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=paddock).
 
 ## Where your files live
 
